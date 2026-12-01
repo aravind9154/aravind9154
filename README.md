@@ -16,11 +16,11 @@ My experience comes from personal product and research projects. I completed my 
 
 # C O P L I T
 
-**AI-powered SEO intelligence**
+**Website Intelligence & Guided Optimization Platform**
 
 ### From website diagnostics to informed action.
 
-COPLIT is an AI-powered SEO intelligence platform designed around the work that follows a website audit: deciding what matters, understanding why, making corrections and checking whether they worked. Its defining product principle is to connect every supported resolution workflow to website-specific evidence rather than rely on recommendations alone.
+COPLIT is a website intelligence platform designed to combine deterministic website analysis, contextual AI guidance and evidence-based verification. It focuses on the work that follows a website audit: deciding what matters, understanding why, making corrections and checking whether they worked. Its defining product principle is to connect every supported resolution workflow to website-specific evidence rather than rely on recommendations alone.
 
 [Product overview](https://github.com/aravind9154/COPLIT-Portfolio) · [System architecture](https://github.com/aravind9154/COPLIT-Portfolio/blob/main/ARCHITECTURE.md)
 
@@ -100,7 +100,7 @@ These choices balance inspection depth, traceability, resource consumption and t
 
 A structured research assignment examining how experienced SEO practitioners approach AI-assisted content creation, semantic SEO, search quality and content automation.
 
-I selected 10 practitioners, reviewed material published between April and June 2026, organized LinkedIn and YouTube research by author, and synthesized common themes. The repository includes a Python transcript-collection utility alongside the research methodology and source records.
+I selected 10 practitioners, reviewed published practitioner material across multiple publication dates, organized LinkedIn and YouTube research by author, and synthesized common themes. The repository includes a Python transcript-collection utility alongside the research methodology and source records.
 
 **Research conclusion:** The synthesis identified recurring emphasis on semantic relationships, topical coverage, structured content workflows and human editorial review. AI is most useful as an efficiency tool when paired with expertise and fact-checking, rather than as a substitute for quality judgment.
 
