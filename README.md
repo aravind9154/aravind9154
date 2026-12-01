@@ -12,6 +12,14 @@ I build and investigate software products across product research, software syst
 | [Tiny Stack Virtual Machine](https://github.com/aravind9154/tiny-stack-virtual-machine) | Public TypeScript interpreter, executable fixtures and documented test provenance |
 | [AI-assisted content research](https://github.com/aravind9154/100hires-growth-marketing-task) | Practitioner research, source organization and thematic synthesis |
 
+## Selected projects
+
+| Project | What it demonstrates |
+|---|---|
+| [COPLIT](https://github.com/aravind9154/COPLIT-Portfolio) | Product decisions, software architecture and evidence-based verification |
+| [Tiny Stack Virtual Machine](https://github.com/aravind9154/tiny-stack-virtual-machine) | Public TypeScript interpreter, executable fixtures and documented test provenance |
+| [AI-assisted content research](https://github.com/aravind9154/100hires-growth-marketing-task) | Practitioner research, source organization and thematic synthesis |
+
 **Review my work for your role:** [Associate Product Manager](https://github.com/aravind9154/COPLIT-Portfolio/blob/main/roles/associate-product-manager.md) · [Technical Product Analyst](https://github.com/aravind9154/COPLIT-Portfolio/blob/main/roles/technical-product-analyst.md) · [Product Support](https://github.com/aravind9154/COPLIT-Portfolio/blob/main/roles/product-support.md) · [Product Operations](https://github.com/aravind9154/COPLIT-Portfolio/blob/main/roles/product-operations.md) · [Software Engineering](https://github.com/aravind9154/COPLIT-Portfolio/blob/main/roles/junior-software-engineer.md) · [Applied AI design](https://github.com/aravind9154/COPLIT-Portfolio/blob/main/roles/applied-ai.md)
 
 My experience comes from personal product and research projects. I completed my B.Tech in Computer Science and Engineering in April 2026 and am available to join immediately.
